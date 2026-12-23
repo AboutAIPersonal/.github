@@ -9,6 +9,6 @@
 
 ## 相关专题
 
-[AI智能体与扩展](https://github.com/AboutAIAgents) · [模型训练与推理](https://github.com/AboutAIModels)
+[AI 智能体与扩展](https://github.com/AboutAIAgents) · [模型训练与推理](https://github.com/AboutAIModels)
 
 [查看全部仓库](https://github.com/orgs/AboutAIPersonal/repositories)
